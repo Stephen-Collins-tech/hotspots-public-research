@@ -1,8 +1,14 @@
 # F61-F63 — Picking the right model, and a fallback ranker, for repos with little or no history
 
-**Shipped as:** `hotspots train` model-class selection (PR [#114](https://github.com/Stephen-Collins-tech/hotspots/pull/114));
+**Shipped as:** `hotspots train` model-class selection (PR [#114](https://github.com/Stephen-Collins-tech/hotspots/pull/114), **removed in v6.0.0**, see [F305/F310/F311/F313](F305-F310-F311-F313-trained-ranker-removed.md));
 Gini-gated cold-start ranking and a from-scratch `IsolationForest` cold-start screener
-(both PR [#123](https://github.com/Stephen-Collins-tech/hotspots/pull/123), released v1.33.0)
+(both PR [#123](https://github.com/Stephen-Collins-tech/hotspots/pull/123), released v1.33.0,
+**still shipped** as `hotspots analyze --cold-start`)
+
+**Status note (v6.0.0):** the model-class screener (first bullet below) only mattered for
+choosing between RandomForest and Ridge inside `hotspots train`, which no longer exists. The
+Gini-difficulty correlation and the IsolationForest low-Gini fallback (second and third bullets)
+are independent of `train` and remain shipped and live.
 
 ## Claim
 
