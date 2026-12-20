@@ -23,7 +23,9 @@ yourself with just the public CLI and a public git repo — see
 | F41 — C language support | tree-sitter-c parser | Yes |
 | F54 — Bug-commits temporal holdout | shipped, then removed at model_version 6 (ratchet effect, see F168) | No |
 | F55-explain — Ranker explanation layer | `hotspots analyze --explain` | Yes |
-| F07/F19/F22/F28 — Trained tabular ranker | `hotspots train` (RandomForest) | Partial — pipeline yes, original rho numbers need the private labeled corpus |
+| F07/F19/F22/F28 — Trained tabular ranker | `hotspots train` (RandomForest), **removed in v6.0.0** | No — feature no longer exists |
+| F305/F310/F311/F313 — `hotspots train` removed | no trained model beat ranking by file size | No — this is a removal |
+| F319/F320 — Population-free exposure score | `--rank exposure`, then the default ranking signal | Partial — formula yes, pass-rate numbers need the private labeled corpus |
 | F93 — OSV formula refit | burst/ownership weighting in `scoring.rs` | No — needs private OSV/CVE-labeled corpus |
 | F98 — Cold-start anomaly score | IsolationForest cold-start screener | No — needs private low-label-density corpus |
 | F170 — file/module risk calibration | `aggregates.rs` weights | No — needs private 16-repo calibration sweep |

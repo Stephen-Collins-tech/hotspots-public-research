@@ -6,6 +6,12 @@
 directed-coupling reliability screener, PR [#85](https://github.com/Stephen-Collins-tech/hotspots/pull/85) / v1.23.0;
 and a feature that was correctly kept *out* of the trained ranker's input set
 
+**Status note (v6.0.0):** `hotspots train` — and with it the pre-training repo screener (first
+bullet below) — was removed in v6.0.0; see
+[F305/F310/F311/F313](F305-F310-F311-F313-trained-ranker-removed.md). The suppression gate and
+the directed-coupling reliability screener are independent of `train` and remain shipped and live
+in `hotspots analyze`/`diff`.
+
 ## Claim
 
 Five related findings, each about the same underlying problem: a tabular ranker that looks
